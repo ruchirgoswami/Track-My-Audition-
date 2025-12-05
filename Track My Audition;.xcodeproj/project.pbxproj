@@ -1,0 +1,1009 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D54DD3542EE2EB2C008DBF61 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD3532EE2EB2C008DBF61 /* AppDelegate.swift */; };
+		D54DD3562EE2EB2C008DBF61 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD3552EE2EB2C008DBF61 /* SceneDelegate.swift */; };
+		D54DD3592EE2EB2C008DBF61 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3572EE2EB2C008DBF61 /* LaunchScreen.storyboard */; };
+		D54DD35C2EE2EB2C008DBF61 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D54DD35A2EE2EB2C008DBF61 /* Main.storyboard */; };
+		D54DD3652EE2EB2C008DBF61 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD3642EE2EB2C008DBF61 /* AppDelegate.swift */; };
+		D54DD3682EE2EB2C008DBF61 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3662EE2EB2C008DBF61 /* Main.storyboard */; };
+		D54DD36F2EE2EB2C008DBF61 /* Track My Audition; Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D54DD36E2EE2EB2C008DBF61 /* Track My Audition; Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D54DD3792EE2EB2C008DBF61 /* Track My Audition; Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D54DD3782EE2EB2C008DBF61 /* Track My Audition; Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D54DD37E2EE2EB2C008DBF61 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3432EE2EB2B008DBF61 /* Main.html */; };
+		D54DD37F2EE2EB2C008DBF61 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3432EE2EB2B008DBF61 /* Main.html */; };
+		D54DD3802EE2EB2C008DBF61 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3452EE2EB2B008DBF61 /* Icon.png */; };
+		D54DD3812EE2EB2C008DBF61 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3452EE2EB2B008DBF61 /* Icon.png */; };
+		D54DD3822EE2EB2C008DBF61 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3462EE2EB2B008DBF61 /* Style.css */; };
+		D54DD3832EE2EB2C008DBF61 /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3462EE2EB2B008DBF61 /* Style.css */; };
+		D54DD3842EE2EB2C008DBF61 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3472EE2EB2B008DBF61 /* Script.js */; };
+		D54DD3852EE2EB2C008DBF61 /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3472EE2EB2B008DBF61 /* Script.js */; };
+		D54DD3862EE2EB2C008DBF61 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD3482EE2EB2B008DBF61 /* ViewController.swift */; };
+		D54DD3872EE2EB2C008DBF61 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD3482EE2EB2B008DBF61 /* ViewController.swift */; };
+		D54DD3882EE2EB2C008DBF61 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3492EE2EB2C008DBF61 /* Assets.xcassets */; };
+		D54DD3892EE2EB2C008DBF61 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3492EE2EB2C008DBF61 /* Assets.xcassets */; };
+		D54DD38A2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD34B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift */; };
+		D54DD38B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DD34B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift */; };
+		D54DD3A52EE2EB2C008DBF61 /* service-worker-loader.js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39D2EE2EB2C008DBF61 /* service-worker-loader.js */; };
+		D54DD3A62EE2EB2C008DBF61 /* css in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39E2EE2EB2C008DBF61 /* css */; };
+		D54DD3A72EE2EB2C008DBF61 /* js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39F2EE2EB2C008DBF61 /* js */; };
+		D54DD3A82EE2EB2C008DBF61 /* dashboard.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A02EE2EB2C008DBF61 /* dashboard.html */; };
+		D54DD3A92EE2EB2C008DBF61 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A12EE2EB2C008DBF61 /* icons */; };
+		D54DD3AA2EE2EB2C008DBF61 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A22EE2EB2C008DBF61 /* manifest.json */; };
+		D54DD3AB2EE2EB2C008DBF61 /* background.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A32EE2EB2C008DBF61 /* background.html */; };
+		D54DD3AC2EE2EB2C008DBF61 /* app.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A42EE2EB2C008DBF61 /* app.html */; };
+		D54DD3AD2EE2EB2C008DBF61 /* service-worker-loader.js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39D2EE2EB2C008DBF61 /* service-worker-loader.js */; };
+		D54DD3AE2EE2EB2C008DBF61 /* css in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39E2EE2EB2C008DBF61 /* css */; };
+		D54DD3AF2EE2EB2C008DBF61 /* js in Resources */ = {isa = PBXBuildFile; fileRef = D54DD39F2EE2EB2C008DBF61 /* js */; };
+		D54DD3B02EE2EB2C008DBF61 /* dashboard.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A02EE2EB2C008DBF61 /* dashboard.html */; };
+		D54DD3B12EE2EB2C008DBF61 /* icons in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A12EE2EB2C008DBF61 /* icons */; };
+		D54DD3B22EE2EB2C008DBF61 /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A22EE2EB2C008DBF61 /* manifest.json */; };
+		D54DD3B32EE2EB2C008DBF61 /* background.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A32EE2EB2C008DBF61 /* background.html */; };
+		D54DD3B42EE2EB2C008DBF61 /* app.html in Resources */ = {isa = PBXBuildFile; fileRef = D54DD3A42EE2EB2C008DBF61 /* app.html */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D54DD3702EE2EB2C008DBF61 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D54DD33D2EE2EB2B008DBF61 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D54DD36D2EE2EB2C008DBF61;
+			remoteInfo = "Track My Audition; Extension (iOS)";
+		};
+		D54DD37A2EE2EB2C008DBF61 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D54DD33D2EE2EB2B008DBF61 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D54DD3772EE2EB2C008DBF61;
+			remoteInfo = "Track My Audition; Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D54DD3912EE2EB2C008DBF61 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D54DD36F2EE2EB2C008DBF61 /* Track My Audition; Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD3982EE2EB2C008DBF61 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D54DD3792EE2EB2C008DBF61 /* Track My Audition; Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D54DD3442EE2EB2B008DBF61 /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		D54DD3452EE2EB2B008DBF61 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		D54DD3462EE2EB2B008DBF61 /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		D54DD3472EE2EB2B008DBF61 /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		D54DD3482EE2EB2B008DBF61 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		D54DD3492EE2EB2C008DBF61 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D54DD34B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		D54DD3502EE2EB2C008DBF61 /* Track My Audition;.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Track My Audition;.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D54DD3532EE2EB2C008DBF61 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D54DD3552EE2EB2C008DBF61 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		D54DD3582EE2EB2C008DBF61 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		D54DD35B2EE2EB2C008DBF61 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D54DD35D2EE2EB2C008DBF61 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D54DD3622EE2EB2C008DBF61 /* Track My Audition;.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Track My Audition;.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D54DD3642EE2EB2C008DBF61 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		D54DD3672EE2EB2C008DBF61 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		D54DD3692EE2EB2C008DBF61 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D54DD36E2EE2EB2C008DBF61 /* Track My Audition; Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Track My Audition; Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D54DD3732EE2EB2C008DBF61 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D54DD3782EE2EB2C008DBF61 /* Track My Audition; Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Track My Audition; Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D54DD37D2EE2EB2C008DBF61 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D54DD39D2EE2EB2C008DBF61 /* service-worker-loader.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "service-worker-loader.js"; path = "../../dukto/tma_extension_live/service-worker-loader.js"; sourceTree = "<group>"; };
+		D54DD39E2EE2EB2C008DBF61 /* css */ = {isa = PBXFileReference; lastKnownFileType = folder; name = css; path = ../../dukto/tma_extension_live/css; sourceTree = "<group>"; };
+		D54DD39F2EE2EB2C008DBF61 /* js */ = {isa = PBXFileReference; lastKnownFileType = folder; name = js; path = ../../dukto/tma_extension_live/js; sourceTree = "<group>"; };
+		D54DD3A02EE2EB2C008DBF61 /* dashboard.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = dashboard.html; path = ../../dukto/tma_extension_live/dashboard.html; sourceTree = "<group>"; };
+		D54DD3A12EE2EB2C008DBF61 /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = ../../dukto/tma_extension_live/icons; sourceTree = "<group>"; };
+		D54DD3A22EE2EB2C008DBF61 /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../dukto/tma_extension_live/manifest.json; sourceTree = "<group>"; };
+		D54DD3A32EE2EB2C008DBF61 /* background.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = background.html; path = ../../dukto/tma_extension_live/background.html; sourceTree = "<group>"; };
+		D54DD3A42EE2EB2C008DBF61 /* app.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = app.html; path = ../../dukto/tma_extension_live/app.html; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D54DD34D2EE2EB2C008DBF61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD35F2EE2EB2C008DBF61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD36B2EE2EB2C008DBF61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD3752EE2EB2C008DBF61 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D54DD33C2EE2EB2B008DBF61 = {
+			isa = PBXGroup;
+			children = (
+				D54DD3412EE2EB2B008DBF61 /* Shared (App) */,
+				D54DD34A2EE2EB2C008DBF61 /* Shared (Extension) */,
+				D54DD3522EE2EB2C008DBF61 /* iOS (App) */,
+				D54DD3632EE2EB2C008DBF61 /* macOS (App) */,
+				D54DD3722EE2EB2C008DBF61 /* iOS (Extension) */,
+				D54DD37C2EE2EB2C008DBF61 /* macOS (Extension) */,
+				D54DD3512EE2EB2C008DBF61 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D54DD3412EE2EB2B008DBF61 /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3482EE2EB2B008DBF61 /* ViewController.swift */,
+				D54DD3492EE2EB2C008DBF61 /* Assets.xcassets */,
+				D54DD3422EE2EB2B008DBF61 /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		D54DD3422EE2EB2B008DBF61 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3432EE2EB2B008DBF61 /* Main.html */,
+				D54DD3452EE2EB2B008DBF61 /* Icon.png */,
+				D54DD3462EE2EB2B008DBF61 /* Style.css */,
+				D54DD3472EE2EB2B008DBF61 /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D54DD34A2EE2EB2C008DBF61 /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD39C2EE2EB2C008DBF61 /* Resources */,
+				D54DD34B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		D54DD3512EE2EB2C008DBF61 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3502EE2EB2C008DBF61 /* Track My Audition;.app */,
+				D54DD3622EE2EB2C008DBF61 /* Track My Audition;.app */,
+				D54DD36E2EE2EB2C008DBF61 /* Track My Audition; Extension.appex */,
+				D54DD3782EE2EB2C008DBF61 /* Track My Audition; Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D54DD3522EE2EB2C008DBF61 /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3532EE2EB2C008DBF61 /* AppDelegate.swift */,
+				D54DD3552EE2EB2C008DBF61 /* SceneDelegate.swift */,
+				D54DD3572EE2EB2C008DBF61 /* LaunchScreen.storyboard */,
+				D54DD35A2EE2EB2C008DBF61 /* Main.storyboard */,
+				D54DD35D2EE2EB2C008DBF61 /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		D54DD3632EE2EB2C008DBF61 /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3642EE2EB2C008DBF61 /* AppDelegate.swift */,
+				D54DD3662EE2EB2C008DBF61 /* Main.storyboard */,
+				D54DD3692EE2EB2C008DBF61 /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		D54DD3722EE2EB2C008DBF61 /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD3732EE2EB2C008DBF61 /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		D54DD37C2EE2EB2C008DBF61 /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD37D2EE2EB2C008DBF61 /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		D54DD39C2EE2EB2C008DBF61 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D54DD39D2EE2EB2C008DBF61 /* service-worker-loader.js */,
+				D54DD39E2EE2EB2C008DBF61 /* css */,
+				D54DD39F2EE2EB2C008DBF61 /* js */,
+				D54DD3A02EE2EB2C008DBF61 /* dashboard.html */,
+				D54DD3A12EE2EB2C008DBF61 /* icons */,
+				D54DD3A22EE2EB2C008DBF61 /* manifest.json */,
+				D54DD3A32EE2EB2C008DBF61 /* background.html */,
+				D54DD3A42EE2EB2C008DBF61 /* app.html */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D54DD34F2EE2EB2C008DBF61 /* Track My Audition; (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D54DD3922EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; (iOS)" */;
+			buildPhases = (
+				D54DD34C2EE2EB2C008DBF61 /* Sources */,
+				D54DD34D2EE2EB2C008DBF61 /* Frameworks */,
+				D54DD34E2EE2EB2C008DBF61 /* Resources */,
+				D54DD3912EE2EB2C008DBF61 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D54DD3712EE2EB2C008DBF61 /* PBXTargetDependency */,
+			);
+			name = "Track My Audition; (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Track My Audition; (iOS)";
+			productReference = D54DD3502EE2EB2C008DBF61 /* Track My Audition;.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D54DD3612EE2EB2C008DBF61 /* Track My Audition; (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D54DD3992EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; (macOS)" */;
+			buildPhases = (
+				D54DD35E2EE2EB2C008DBF61 /* Sources */,
+				D54DD35F2EE2EB2C008DBF61 /* Frameworks */,
+				D54DD3602EE2EB2C008DBF61 /* Resources */,
+				D54DD3982EE2EB2C008DBF61 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D54DD37B2EE2EB2C008DBF61 /* PBXTargetDependency */,
+			);
+			name = "Track My Audition; (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Track My Audition; (macOS)";
+			productReference = D54DD3622EE2EB2C008DBF61 /* Track My Audition;.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D54DD36D2EE2EB2C008DBF61 /* Track My Audition; Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D54DD38E2EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; Extension (iOS)" */;
+			buildPhases = (
+				D54DD36A2EE2EB2C008DBF61 /* Sources */,
+				D54DD36B2EE2EB2C008DBF61 /* Frameworks */,
+				D54DD36C2EE2EB2C008DBF61 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Track My Audition; Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "Track My Audition; Extension (iOS)";
+			productReference = D54DD36E2EE2EB2C008DBF61 /* Track My Audition; Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D54DD3772EE2EB2C008DBF61 /* Track My Audition; Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D54DD3952EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; Extension (macOS)" */;
+			buildPhases = (
+				D54DD3742EE2EB2C008DBF61 /* Sources */,
+				D54DD3752EE2EB2C008DBF61 /* Frameworks */,
+				D54DD3762EE2EB2C008DBF61 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Track My Audition; Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "Track My Audition; Extension (macOS)";
+			productReference = D54DD3782EE2EB2C008DBF61 /* Track My Audition; Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D54DD33D2EE2EB2B008DBF61 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					D54DD34F2EE2EB2C008DBF61 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					D54DD3612EE2EB2C008DBF61 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					D54DD36D2EE2EB2C008DBF61 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					D54DD3772EE2EB2C008DBF61 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = D54DD3402EE2EB2B008DBF61 /* Build configuration list for PBXProject "Track My Audition;" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D54DD33C2EE2EB2B008DBF61;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D54DD3512EE2EB2C008DBF61 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D54DD34F2EE2EB2C008DBF61 /* Track My Audition; (iOS) */,
+				D54DD3612EE2EB2C008DBF61 /* Track My Audition; (macOS) */,
+				D54DD36D2EE2EB2C008DBF61 /* Track My Audition; Extension (iOS) */,
+				D54DD3772EE2EB2C008DBF61 /* Track My Audition; Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D54DD34E2EE2EB2C008DBF61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3802EE2EB2C008DBF61 /* Icon.png in Resources */,
+				D54DD3592EE2EB2C008DBF61 /* LaunchScreen.storyboard in Resources */,
+				D54DD37E2EE2EB2C008DBF61 /* Main.html in Resources */,
+				D54DD3842EE2EB2C008DBF61 /* Script.js in Resources */,
+				D54DD3882EE2EB2C008DBF61 /* Assets.xcassets in Resources */,
+				D54DD35C2EE2EB2C008DBF61 /* Main.storyboard in Resources */,
+				D54DD3822EE2EB2C008DBF61 /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD3602EE2EB2C008DBF61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3812EE2EB2C008DBF61 /* Icon.png in Resources */,
+				D54DD3832EE2EB2C008DBF61 /* Style.css in Resources */,
+				D54DD3682EE2EB2C008DBF61 /* Main.storyboard in Resources */,
+				D54DD3852EE2EB2C008DBF61 /* Script.js in Resources */,
+				D54DD3892EE2EB2C008DBF61 /* Assets.xcassets in Resources */,
+				D54DD37F2EE2EB2C008DBF61 /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD36C2EE2EB2C008DBF61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3B32EE2EB2C008DBF61 /* background.html in Resources */,
+				D54DD3AE2EE2EB2C008DBF61 /* css in Resources */,
+				D54DD3B02EE2EB2C008DBF61 /* dashboard.html in Resources */,
+				D54DD3AF2EE2EB2C008DBF61 /* js in Resources */,
+				D54DD3B42EE2EB2C008DBF61 /* app.html in Resources */,
+				D54DD3B12EE2EB2C008DBF61 /* icons in Resources */,
+				D54DD3B22EE2EB2C008DBF61 /* manifest.json in Resources */,
+				D54DD3AD2EE2EB2C008DBF61 /* service-worker-loader.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD3762EE2EB2C008DBF61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3AB2EE2EB2C008DBF61 /* background.html in Resources */,
+				D54DD3A62EE2EB2C008DBF61 /* css in Resources */,
+				D54DD3A82EE2EB2C008DBF61 /* dashboard.html in Resources */,
+				D54DD3A72EE2EB2C008DBF61 /* js in Resources */,
+				D54DD3AC2EE2EB2C008DBF61 /* app.html in Resources */,
+				D54DD3A92EE2EB2C008DBF61 /* icons in Resources */,
+				D54DD3AA2EE2EB2C008DBF61 /* manifest.json in Resources */,
+				D54DD3A52EE2EB2C008DBF61 /* service-worker-loader.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D54DD34C2EE2EB2C008DBF61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3862EE2EB2C008DBF61 /* ViewController.swift in Sources */,
+				D54DD3542EE2EB2C008DBF61 /* AppDelegate.swift in Sources */,
+				D54DD3562EE2EB2C008DBF61 /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD35E2EE2EB2C008DBF61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD3872EE2EB2C008DBF61 /* ViewController.swift in Sources */,
+				D54DD3652EE2EB2C008DBF61 /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD36A2EE2EB2C008DBF61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD38A2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D54DD3742EE2EB2C008DBF61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D54DD38B2EE2EB2C008DBF61 /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D54DD3712EE2EB2C008DBF61 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D54DD36D2EE2EB2C008DBF61 /* Track My Audition; Extension (iOS) */;
+			targetProxy = D54DD3702EE2EB2C008DBF61 /* PBXContainerItemProxy */;
+		};
+		D54DD37B2EE2EB2C008DBF61 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D54DD3772EE2EB2C008DBF61 /* Track My Audition; Extension (macOS) */;
+			targetProxy = D54DD37A2EE2EB2C008DBF61 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		D54DD3432EE2EB2B008DBF61 /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D54DD3442EE2EB2B008DBF61 /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		D54DD3572EE2EB2C008DBF61 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D54DD3582EE2EB2C008DBF61 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		D54DD35A2EE2EB2C008DBF61 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D54DD35B2EE2EB2C008DBF61 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		D54DD3662EE2EB2C008DBF61 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D54DD3672EE2EB2C008DBF61 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		D54DD38C2EE2EB2C008DBF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D54DD38D2EE2EB2C008DBF61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D54DD38F2EE2EB2C008DBF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition; Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-.Extension";
+				PRODUCT_NAME = "Track My Audition; Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D54DD3902EE2EB2C008DBF61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition; Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-.Extension";
+				PRODUCT_NAME = "Track My Audition; Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D54DD3932EE2EB2C008DBF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition;";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-";
+				PRODUCT_NAME = "Track My Audition;";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D54DD3942EE2EB2C008DBF61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition;";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-";
+				PRODUCT_NAME = "Track My Audition;";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D54DD3962EE2EB2C008DBF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition; Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-.Extension";
+				PRODUCT_NAME = "Track My Audition; Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D54DD3972EE2EB2C008DBF61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition; Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-.Extension";
+				PRODUCT_NAME = "Track My Audition; Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D54DD39A2EE2EB2C008DBF61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N33W6V7S6;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition;";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yourCompany.Track-My-Audition-";
+				PRODUCT_NAME = "Track My Audition;";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D54DD39B2EE2EB2C008DBF61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6N33W6V7S6;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Track My Audition;";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Josh.Track-My-Audition";
+				PRODUCT_NAME = "Track My Audition;";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D54DD3402EE2EB2B008DBF61 /* Build configuration list for PBXProject "Track My Audition;" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D54DD38C2EE2EB2C008DBF61 /* Debug */,
+				D54DD38D2EE2EB2C008DBF61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D54DD38E2EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D54DD38F2EE2EB2C008DBF61 /* Debug */,
+				D54DD3902EE2EB2C008DBF61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D54DD3922EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D54DD3932EE2EB2C008DBF61 /* Debug */,
+				D54DD3942EE2EB2C008DBF61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D54DD3952EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D54DD3962EE2EB2C008DBF61 /* Debug */,
+				D54DD3972EE2EB2C008DBF61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D54DD3992EE2EB2C008DBF61 /* Build configuration list for PBXNativeTarget "Track My Audition; (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D54DD39A2EE2EB2C008DBF61 /* Debug */,
+				D54DD39B2EE2EB2C008DBF61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D54DD33D2EE2EB2B008DBF61 /* Project object */;
+}
